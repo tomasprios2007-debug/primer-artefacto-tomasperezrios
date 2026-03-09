@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)file:///C:/Users/Edith/Downloads/remixed-813d3a44.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Cómo se define el Salario Mínimo en Colombia?</title>
+<link href="./¿Cómo se define el Salario Mínimo en Colombia__files/css2" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C8922A;
+    --gold-light: #E8B84B;
+    --dark: #0F0E0C;
+    --dark2: #1A1916;
+    --dark3: #252320;
+    --cream: #F5EDD8;
+    --cream2: #EDE0C4;
+    --red: #C0392B;
+    --green: #27AE60;
+    --blue: #2980B9;
+    --text: #D4C9B0;
+    --text-dim: #8A7E68;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--dark2);
+    border-bottom: 1px solid #2a2820;
+    padding: 60px 24px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 300px;
+    background: radial-gradient(ellipse, rgba(200,146,42,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.4);
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    color: var(--cream);
+    line-height: 1.1;
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
+  .hero h1 span { color: var(--gold-light); }
+  .hero p {
+    font-size: 16px;
+    color: var(--text-dim);
+    max-width: 480px;
+    margin: 0 auto 36px;
+    line-height: 1.6;
+  }
+  .hero-amount {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--dark3);
+    border: 1px solid rgba(200,146,42,0.3);
+    border-radius: 16px;
+    padding: 20px 40px;
+  }
+  .hero-amount small { font-size: 11px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+  .hero-amount strong { font-family: 'Fraunces', serif; font-size: 2.4rem; color: var(--gold-light); }
+  .hero-amount span { font-size: 12px; color: var(--text-dim); }
+
+  /* PROGRESS NAV */
+  .progress-nav {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    padding: 0 24px;
+    background: var(--dark2);
+    border-bottom: 1px solid #2a2820;
+    overflow-x: auto;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-step {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 20px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s;
+    white-space: nowrap;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+  .nav-step:hover { color: var(--text); }
+  .nav-step.active {
+    color: var(--gold-light);
+    border-bottom-color: var(--gold);
+  }
+  .nav-step .num {
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700;
+    flex-shrink: 0;
+  }
+  .nav-step.active .num {
+    background: var(--gold);
+    color: var(--dark);
+  }
+
+  /* MAIN CONTENT */
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  .section { display: none; }
+  .section.active { display: block; animation: fadeUp 0.5s ease; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* SECTION HEADER */
+  .sec-header {
+    margin-bottom: 32px;
+  }
+  .sec-num {
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 10px; font-weight: 600;
+  }
+  .sec-header h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    color: var(--cream);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  .sec-header p {
+    font-size: 16px;
+    color: var(--text-dim);
+    line-height: 1.7;
+    max-width: 620px;
+  }
+
+  /* CARDS */
+  .card {
+    background: var(--dark2);
+    border: 1px solid #2a2820;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s;
+  }
+  .card:hover { border-color: rgba(200,146,42,0.25); }
+
+  .card-icon {
+    font-size: 2rem;
+    margin-bottom: 14px;
+    display: block;
+  }
+  .card h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.2rem;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+  .card p { font-size: 14px; color: var(--text-dim); line-height: 1.7; }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  /* ACTORS */
+  .actor {
+    background: var(--dark2);
+    border: 1px solid #2a2820;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    gap: 18px;
+    margin-bottom: 16px;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+  .actor:hover { border-color: rgba(200,146,42,0.3); transform: translateX(4px); }
+  .actor-emoji {
+    font-size: 2.2rem;
+    flex-shrink: 0;
+    width: 52px; height: 52px;
+    background: var(--dark3);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .actor-body h3 {
+    font-family: 'Fraunces', serif;
+    color: var(--cream);
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+  }
+  .actor-body .role {
+    font-size: 11px; color: var(--gold); letter-spacing: 2px;
+    text-transform: uppercase; font-weight: 600; margin-bottom: 8px;
+  }
+  .actor-body p { font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+  .actor-detail {
+    display: none;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #2a2820;
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .actor.open .actor-detail { display: block; }
+  .actor.open { border-color: rgba(200,146,42,0.4); }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 32px;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 8px; bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 32px;
+  }
+  .tl-dot {
+    position: absolute;
+    left: -28px; top: 4px;
+    width: 14px; height: 14px;
+    background: var(--dark2);
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    transition: all 0.3s;
+  }
+  .tl-item.highlight .tl-dot {
+    background: var(--gold);
+    box-shadow: 0 0 12px rgba(200,146,42,0.5);
+  }
+  .tl-month {
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); font-weight: 600; margin-bottom: 6px;
+  }
+  .tl-title {
+    font-family: 'Fraunces', serif;
+    color: var(--cream);
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+  }
+  .tl-desc { font-size: 13px; color: var(--text-dim); line-height: 1.6; }
+
+  /* FORMULA */
+  .formula-block {
+    background: var(--dark3);
+    border: 1px solid rgba(200,146,42,0.2);
+    border-radius: 16px;
+    padding: 32px;
+    margin: 24px 0;
+    text-align: center;
+  }
+  .formula-label { font-size: 11px; letter-spacing: 3px; color: var(--text-dim); text-transform: uppercase; margin-bottom: 16px; }
+  .formula {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    color: var(--cream);
+    line-height: 1.8;
+  }
+  .formula .var {
+    display: inline-block;
+    background: rgba(200,146,42,0.15);
+    border: 1px solid rgba(200,146,42,0.3);
+    color: var(--gold-light);
+    padding: 2px 10px;
+    border-radius: 6px;
+    font-size: 0.9em;
+  }
+
+  /* INTERACTIVE SLIDERS */
+  .sim-card {
+    background: var(--dark2);
+    border: 1px solid #2a2820;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+  }
+  .sim-card h3 {
+    font-family: 'Fraunces', serif;
+    color: var(--cream);
+    margin-bottom: 6px;
+  }
+  .sim-card > p { font-size: 13px; color: var(--text-dim); margin-bottom: 20px; line-height: 1.6; }
+
+  .slider-row {
+    margin-bottom: 20px;
+  }
+  .slider-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .slider-name { font-size: 13px; color: var(--text); }
+  .slider-val {
+    font-size: 13px;
+    color: var(--gold-light);
+    font-weight: 600;
+  }
+  input[type=range] {
+    width: 100%;
+    appearance: none;
+    height: 4px;
+    background: #2a2820;
+    border-radius: 2px;
+    outline: none;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--gold);
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(200,146,42,0.4);
+  }
+
+  .sim-result {
+    background: var(--dark3);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 16px;
+  }
+  .sim-result small { font-size: 11px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+  .sim-result .amount {
+    font-family: 'Fraunces', serif;
+    font-size: 2.2rem;
+    color: var(--gold-light);
+    display: block;
+    margin: 6px 0 4px;
+  }
+  .sim-result .delta {
+    font-size: 13px;
+    padding: 3px 12px;
+    border-radius: 20px;
+    display: inline-block;
+  }
+  .delta.up { background: rgba(39,174,96,0.15); color: #27AE60; }
+  .delta.down { background: rgba(192,57,43,0.15); color: #C0392B; }
+
+  /* OUTCOMES */
+  .outcome-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  @media(max-width: 600px) { .outcome-split { grid-template-columns: 1fr; } }
+
+  .outcome-box {
+    background: var(--dark2);
+    border-radius: 16px;
+    padding: 24px;
+    border-top: 3px solid transparent;
+  }
+  .outcome-box.green { border-color: var(--green); }
+  .outcome-box.red { border-color: var(--red); }
+  .outcome-box h4 {
+    font-family: 'Fraunces', serif;
+    color: var(--cream);
+    margin-bottom: 12px;
+    font-size: 1rem;
+  }
+  .outcome-box ul { list-style: none; }
+  .outcome-box ul li {
+    font-size: 13px;
+    color: var(--text-dim);
+    padding: 6px 0;
+    border-bottom: 1px solid #2a2820;
+    line-height: 1.5;
+  }
+  .outcome-box ul li:last-child { border-bottom: none; }
+  .outcome-box ul li::before {
+    margin-right: 8px;
+    font-size: 12px;
+  }
+  .outcome-box.green ul li::before { content: '✓'; color: var(--green); }
+  .outcome-box.red ul li::before { content: '✗'; color: var(--red); }
+
+  /* QUIZ */
+  .quiz-card {
+    background: var(--dark2);
+    border: 1px solid #2a2820;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+  }
+  .quiz-q {
+    font-family: 'Fraunces', serif;
+    font-size: 1.15rem;
+    color: var(--cream);
+    margin-bottom: 20px;
+  }
+  .quiz-options {
+    display: grid;
+    gap: 10px;
+  }
+  .quiz-opt {
+    background: var(--dark3);
+    border: 1px solid #2a2820;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+  }
+  .quiz-opt:hover:not(:disabled) {
+    border-color: rgba(200,146,42,0.4);
+    color: var(--cream);
+  }
+  .quiz-opt.correct {
+    background: rgba(39,174,96,0.1);
+    border-color: var(--green);
+    color: #27AE60;
+  }
+  .quiz-opt.wrong {
+    background: rgba(192,57,43,0.1);
+    border-color: var(--red);
+    color: #C0392B;
+  }
+  .quiz-feedback {
+    display: none;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .quiz-feedback.show { display: block; }
+  .quiz-feedback.good { background: rgba(39,174,96,0.1); color: #27AE60; border: 1px solid rgba(39,174,96,0.2); }
+  .quiz-feedback.bad { background: rgba(192,57,43,0.1); color: #C0392B; border: 1px solid rgba(192,57,43,0.2); }
+
+  /* NAV BUTTONS */
+  .btn-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 28px;
+    border-top: 1px solid #2a2820;
+  }
+  .btn {
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+  }
+  .btn-primary:hover { background: var(--gold-light); }
+  .btn-secondary {
+    background: transparent;
+    color: var(--text-dim);
+    border: 1px solid #2a2820;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+  .btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+  /* HIGHLIGHT BOX */
+  .highlight-box {
+    background: rgba(200,146,42,0.08);
+    border-left: 3px solid var(--gold);
+    border-radius: 0 12px 12px 0;
+    padding: 18px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .highlight-box strong { color: var(--gold-light); }
+
+  /* INFOGRAPHIC BAR */
+  .bar-item {
+    margin-bottom: 16px;
+  }
+  .bar-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  .bar-label span:first-child { color: var(--text); }
+  .bar-label span:last-child { color: var(--gold-light); font-weight: 600; }
+  .bar-track {
+    background: #2a2820;
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    width: 0;
+    transition: width 1.2s ease;
+  }
+
+  /* COMPARISON TABLE */
+  .cmp-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 24px 0;
+  }
+  .cmp-table th {
+    background: var(--dark3);
+    color: var(--gold-light);
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 11px;
+    text-transform: uppercase;
+  }
+  .cmp-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #2a2820;
+    color: var(--text-dim);
+  }
+  .cmp-table tr:hover td { background: rgba(255,255,255,0.02); }
+  .cmp-table td:first-child { color: var(--text); font-weight: 500; }
+
+  /* TOOLTIP */
+  .tooltip-word {
+    border-bottom: 1px dashed var(--gold);
+    cursor: help;
+    color: var(--gold-light);
+    position: relative;
+  }
+  .tooltip-word:hover::after {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dark3);
+    border: 1px solid rgba(200,146,42,0.3);
+    color: var(--text);
+    font-size: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    white-space: nowrap;
+    z-index: 10;
+    margin-bottom: 6px;
+    pointer-events: none;
+  }
+
+  /* FINAL CARD */
+  .final-stat {
+    text-align: center;
+    padding: 40px 24px;
+    background: var(--dark2);
+    border: 1px solid rgba(200,146,42,0.2);
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .final-stat .big {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: var(--gold-light);
+    display: block;
+    line-height: 1;
+    margin: 12px 0 6px;
+  }
+  .final-stat small { font-size: 12px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--dark); }
+  ::-webkit-scrollbar-thumb { background: #3a3830; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">🇨🇴 Economía Colombiana · Guía Interactiva</div>
+  <h1>¿Cómo se define el<br><span>Salario Mínimo</span><br>en Colombia?</h1>
+  <p>Aprende paso a paso, sin tecnicismos, cómo se negocia el sueldo mínimo que afecta a millones de colombianos cada año.</p>
+  <div class="hero-amount">
+    <small>Salario mínimo 2025</small>
+    <strong>$1.423.500</strong>
+    <span>más subsidio de transporte: $200.000</span>
+  </div>
+</div>
+
+<!-- PROGRESS NAV -->
+<nav class="progress-nav">
+  <div class="nav-step active" onclick="goTo(0)"><span class="num">1</span> ¿Qué es?</div>
+  <div class="nav-step" onclick="goTo(1)"><span class="num">2</span> ¿Quiénes deciden?</div>
+  <div class="nav-step" onclick="goTo(2)"><span class="num">3</span> Los factores</div>
+  <div class="nav-step" onclick="goTo(3)"><span class="num">4</span> El proceso</div>
+  <div class="nav-step" onclick="goTo(4)"><span class="num">5</span> Simula</div>
+  <div class="nav-step" onclick="goTo(5)"><span class="num">6</span> Impacto</div>
+  <div class="nav-step" onclick="goTo(6)"><span class="num">7</span> ¿Ya aprendiste?</div>
+</nav>
+
+<div class="container">
+
+  <!-- SECTION 1: QUÉ ES -->
+  <div class="section active" id="sec-0">
+    <div class="sec-header">
+      <div class="sec-num">Sección 01</div>
+      <h2>¿Qué es el Salario Mínimo?</h2>
+      <p>Comencemos por lo básico. El salario mínimo es el piso: el valor más bajo que un empleador puede pagarle legalmente a un trabajador en Colombia.</p>
+    </div>
+
+    <div class="highlight-box">
+      💡 Piénsalo así: si el salario mínimo fuera el precio del metro cuadrado de un apartamento, ningún dueño podría vender por debajo de ese precio. El mínimo es el <strong>precio base del trabajo</strong>.
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <span class="card-icon">🛡️</span>
+        <h3>Protege al trabajador</h3>
+        <p>Garantiza que nadie pueda ser explotado con un sueldo irrisorio, sin importar el sector o la empresa.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📊</span>
+        <h3>Mueve la economía</h3>
+        <p>Más de 2.3 millones de colombianos ganan exactamente el mínimo. Lo que pase con él afecta el consumo de todo el país.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">📅</span>
+        <h3>Se ajusta cada año</h3>
+        <p>Colombia revisa el salario mínimo cada 31 de diciembre para que entre en vigencia el 1° de enero del año siguiente.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📌 ¿Sabías esto?</h3>
+      <p>El salario mínimo en Colombia incluye dos partes: el salario mensual base y el <strong>auxilio de transporte</strong>, un bono extra para ayudar a cubrir el costo de movilizarse al trabajo. En 2025, el salario mínimo fue de $1.423.500 + $200.000 de transporte.</p>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" disabled="">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(1)">Siguiente: ¿Quiénes deciden? →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 2: ACTORES -->
+  <div class="section" id="sec-1">
+    <div class="sec-header">
+      <div class="sec-num">Sección 02</div>
+      <h2>¿Quiénes se sientan a negociar?</h2>
+      <p>No es el gobierno el que decide solo. Hay una mesa de negociación con tres "equipos". Haz clic en cada uno para conocerlos.</p>
+    </div>
+
+    <div class="actor" onclick="toggleActor(this)">
+      <div class="actor-emoji">🏛️</div>
+      <div class="actor-body">
+        <div class="role">Actor 1 · Árbitro y participante</div>
+        <h3>El Gobierno Nacional</h3>
+        <p>Representado por el Ministerio del Trabajo y el Ministerio de Hacienda. Busca un equilibrio entre la economía y el bienestar social.</p>
+        <div class="actor-detail">
+          <strong>¿Qué quiere?</strong> Que el aumento no dispare la inflación ni frene la creación de empleo, pero que tampoco sea tan bajo que perjudique a los trabajadores. Además, si no hay acuerdo, el gobierno puede decretar el salario mínimo de forma unilateral, aunque esto es políticamente costoso.
+        </div>
+      </div>
+    </div>
+
+    <div class="actor" onclick="toggleActor(this)">
+      <div class="actor-emoji">🏭</div>
+      <div class="actor-body">
+        <div class="role">Actor 2 · Los que pagan</div>
+        <h3>Los Empleadores (Gremios)</h3>
+        <p>Representados por agremiaciones como la ANDI (industria) y Fenalco (comercio). Hablan en nombre de las empresas que pagan los salarios.</p>
+        <div class="actor-detail">
+          <strong>¿Qué quieren?</strong> Un aumento moderado que no encarezca demasiado la nómina. Si los salarios suben mucho, argumentan que las empresas pequeñas no pueden pagar y optan por contratar menos gente o de forma informal.
+        </div>
+      </div>
+    </div>
+
+    <div class="actor" onclick="toggleActor(this)">
+      <div class="actor-emoji">✊</div>
+      <div class="actor-body">
+        <div class="role">Actor 3 · Los trabajadores</div>
+        <h3>Los Sindicatos y Centrales Obreras</h3>
+        <p>Como la CUT, CGT y CTC. Representan los intereses de los trabajadores colombianos en la mesa.</p>
+        <div class="actor-detail">
+          <strong>¿Qué quieren?</strong> El mayor aumento posible, especialmente que supere la inflación del año anterior, para que el poder de compra real de los trabajadores no se pierda. Suelen llegar con propuestas de aumentos del 15–20%.
+        </div>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      🤝 Esta mesa de tres partes se llama <strong>tripartita</strong> (tri = tres). Es el corazón del proceso. Pero también participan como asesores el <strong>Banco de la República</strong> y el <strong>DANE</strong>, que aportan datos económicos objetivos.
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(0)">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(2)">Siguiente: Los factores →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 3: FACTORES -->
+  <div class="section" id="sec-2">
+    <div class="sec-header">
+      <div class="sec-num">Sección 03</div>
+      <h2>¿Qué factores se analizan?</h2>
+      <p>La negociación no es un capricho ni un número al azar. Se revisan variables concretas de la economía colombiana.</p>
+    </div>
+
+    <div class="formula-block">
+      <div class="formula-label">La "fórmula" informal que guía la negociación</div>
+      <div class="formula">
+        Nuevo salario mínimo =<br>
+        Salario actual
+        + <span class="var">Inflación pasada</span>
+        + <span class="var">Productividad</span>
+        + <span class="var">¿Extra sindical?</span>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <span class="card-icon">📈</span>
+        <h3>Inflación del año anterior</h3>
+        <p>Si los precios subieron 9% en el año, el salario mínimo debería subir al menos eso para que el trabajador no pierda poder de compra. Este es el piso mínimo no negociable.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">⚙️</span>
+        <h3>Productividad laboral</h3>
+        <p>Si los trabajadores colombianos produjeron más por hora trabajada, tienen derecho a recibir parte de esa ganancia. Este indicador lo mide el DANE.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">💼</span>
+        <h3>Desempleo</h3>
+        <p>Si hay mucho desempleo, subir demasiado el mínimo puede reducir la contratación. Si hay poco, hay más espacio para subirlo sin riesgo.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🌍</span>
+        <h3>Crecimiento del PIB</h3>
+        <p>El Producto Interno Bruto mide cuánto creció la economía. Si el país creció bien, hay más riqueza para distribuir.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📊 Ejemplo con números reales</h3>
+      <p style="margin-bottom:16px">En la negociación del salario mínimo para 2025:</p>
+      <div class="bar-item" id="bar1">
+        <div class="bar-label"><span>Inflación 2024 (referencia base)</span><span>~9.2%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:0%" data-w="62%"></div></div>
+      </div>
+      <div class="bar-item" id="bar2">
+        <div class="bar-label"><span>Productividad laboral estimada</span><span>~1.8%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:0%" data-w="12%"></div></div>
+      </div>
+      <div class="bar-item" id="bar3">
+        <div class="bar-label"><span>Aumento acordado (total)</span><span>~9.5%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:0%" data-w="65%"></div></div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(1)">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(3); animateBars()">Siguiente: El proceso →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 4: PROCESO -->
+  <div class="section" id="sec-3">
+    <div class="sec-header">
+      <div class="sec-num">Sección 04</div>
+      <h2>¿Cómo es el proceso paso a paso?</h2>
+      <p>Cada fin de año, Colombia vive el mismo ritual: una negociación tensa, con fechas límite y presión pública.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-month">Octubre – Noviembre</div>
+        <div class="tl-title">📋 Preparación y datos</div>
+        <div class="tl-desc">El DANE publica los datos oficiales de inflación, desempleo y productividad. Cada actor contrata economistas para preparar sus propuestas. Los sindicatos hacen encuestas a trabajadores.</div>
+      </div>
+      <div class="tl-item highlight">
+        <div class="tl-dot"></div>
+        <div class="tl-month">Noviembre – Diciembre</div>
+        <div class="tl-title">🤝 Las rondas de negociación</div>
+        <div class="tl-desc">La Comisión Permanente de Concertación de Políticas Salariales y Laborales se reúne varias veces. Cada bando presenta su propuesta. Los sindicatos piden 15–20%, los gremios ofrecen 7–9%. Empieza el regateo.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-month">15 – 30 de Diciembre</div>
+        <div class="tl-title">⚡ La recta final: acuerdo o decreto</div>
+        <div class="tl-desc">Si hay acuerdo, todos firman y se anuncia con orgullo. Si no hay acuerdo (lo que pasa muy seguido), el gobierno debe fijar el salario mínimo mediante un Decreto antes del 31 de diciembre.</div>
+      </div>
+      <div class="tl-item highlight">
+        <div class="tl-dot"></div>
+        <div class="tl-month">31 de Diciembre</div>
+        <div class="tl-title">📰 Decreto publicado</div>
+        <div class="tl-desc">El Decreto entra en vigencia. Sale en el Diario Oficial. Todos los empleadores tienen la obligación legal de aplicarlo desde el 1° de enero.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-month">1 de Enero</div>
+        <div class="tl-title">✅ Nuevo salario mínimo vigente</div>
+        <div class="tl-desc">El nuevo mínimo es ley. Los trabajadores que ganen el mínimo deben ver reflejado el aumento en su primer pago del año.</div>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      ⚠️ <strong>¿Qué pasa si no hay acuerdo?</strong> En la mayoría de años recientes, el gobierno ha tenido que decretar el salario sin acuerdo. Los sindicatos suelen rechazarlo y convocar protestas. En 2023, por ejemplo, se llegó a acuerdo después de intensas negociaciones, algo que no era tan común.
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(2)">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(4); animateBars()">Siguiente: Simula →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 5: SIMULADOR -->
+  <div class="section" id="sec-4">
+    <div class="sec-header">
+      <div class="sec-num">Sección 05</div>
+      <h2>Simula tu propia negociación</h2>
+      <p>Mueve los sliders y observa cómo cada factor afecta el resultado del salario mínimo. ¡Sé tú el negociador!</p>
+    </div>
+
+    <div class="sim-card">
+      <h3>🎛️ Los factores económicos</h3>
+      <p>Ajusta cada variable para ver su impacto en el nuevo salario mínimo. El salario base de referencia es $1.300.000.</p>
+
+      <div class="slider-row">
+        <div class="slider-labels">
+          <span class="slider-name">📈 Inflación del año anterior</span>
+          <span class="slider-val" id="val-inflacion">6.0%</span>
+        </div>
+        <input type="range" id="sl-inflacion" min="3" max="15" value="6" step="0.5" oninput="updateSim()">
+      </div>
+
+      <div class="slider-row">
+        <div class="slider-labels">
+          <span class="slider-name">⚙️ Productividad laboral</span>
+          <span class="slider-val" id="val-productividad">1.5%</span>
+        </div>
+        <input type="range" id="sl-productividad" min="0" max="5" value="1.5" step="0.5" oninput="updateSim()">
+      </div>
+
+      <div class="slider-row">
+        <div class="slider-labels">
+          <span class="slider-name">💼 Tasa de desempleo</span>
+          <span class="slider-val" id="val-desempleo">10.0%</span>
+        </div>
+        <input type="range" id="sl-desempleo" min="5" max="20" value="10" step="0.5" oninput="updateSim()">
+      </div>
+
+      <div class="slider-row">
+        <div class="slider-labels">
+          <span class="slider-name">💪 Presión sindical extra</span>
+          <span class="slider-val" id="val-sindical">1.0%</span>
+        </div>
+        <input type="range" id="sl-sindical" min="0" max="5" value="1" step="0.5" oninput="updateSim()">
+      </div>
+
+      <div class="sim-result">
+        <small>Salario mínimo estimado</small>
+        <span class="amount" id="sim-amount">$&nbsp;1.406.600</span>
+        <div>
+          <span class="delta up" id="sim-delta">+8.2%</span>
+        </div>
+        <p style="font-size:12px;color:var(--text-dim);margin-top:10px;" id="sim-comment">🚀 Aumento generoso. Los trabajadores ganan poder de compra, pero puede haber riesgos inflacionarios.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>💡 ¿Por qué el desempleo reduce el aumento?</h3>
+      <p>Cuando hay mucho desempleo, existe un debate real entre los economistas: si subimos mucho el mínimo, algunas empresas podrían decidir contratar menos personas para reducir costos. Entonces paradójicamente, un aumento muy alto podría dejar a más gente sin empleo. Por eso el desempleo "jala para abajo" el aumento en la simulación.</p>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(3)">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(5)">Siguiente: Impacto →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 6: IMPACTO -->
+  <div class="section" id="sec-5">
+    <div class="sec-header">
+      <div class="sec-num">Sección 06</div>
+      <h2>¿Qué pasa después de la decisión?</h2>
+      <p>El nuevo salario mínimo no solo afecta a quienes ganan el mínimo. Su impacto se siente en toda la economía.</p>
+    </div>
+
+    <div class="outcome-split">
+      <div class="outcome-box green">
+        <h4>✅ Efectos positivos de un aumento justo</h4>
+        <ul>
+          <li>Los trabajadores conservan o mejoran su poder de compra</li>
+          <li>Aumenta el consumo en tiendas, restaurantes y transporte</li>
+          <li>Reduce la desigualdad entre ricos y pobres</li>
+          <li>Estimula la economía local (más compras = más producción)</li>
+          <li>Mejora la motivación y productividad del trabajador</li>
+        </ul>
+      </div>
+      <div class="outcome-box red">
+        <h4>⚠️ Riesgos de un aumento excesivo</h4>
+        <ul>
+          <li>Empresas pequeñas no pueden pagar y quiebran o despiden</li>
+          <li>Impulsa la informalidad laboral (contratos "por debajo de la mesa")</li>
+          <li>Puede acelerar la inflación si los costos se trasladan al precio</li>
+          <li>Reduce la competitividad frente a otros países</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📋 ¿Y qué más se ajusta con el salario mínimo?</h3>
+      <p style="margin-bottom:12px">El salario mínimo no solo cambia el sueldo. ¡Mueve muchas otras cosas automáticamente!</p>
+      <table class="cmp-table">
+        <tbody><tr><th>Variable</th><th>Vínculo con el salario mínimo</th></tr>
+        <tr><td>Subsidio de transporte</td><td>Se ajusta cada año junto con el mínimo</td></tr>
+        <tr><td>Aportes a pensión y salud</td><td>Se calculan como % del salario base</td></tr>
+        <tr><td>Indemnizaciones laborales</td><td>Se expresan en "salarios mínimos"</td></tr>
+        <tr><td>Multas y sanciones laborales</td><td>Se calculan en "SMMLV"</td></tr>
+        <tr><td>Subsidios del Estado (ej. familias)</td><td>Algunos beneficios usan el mínimo como referencia</td></tr>
+        <tr><td>Contratos de arrendamiento</td><td>Algunos arriendo usan el mínimo como referencia</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="highlight-box">
+      📌 <strong>SMMLV</strong> = Salario Mínimo Mensual Legal Vigente. Esta sigla aparece en contratos, sanciones, créditos y subsidios. Es la unidad de medida económica más usada en Colombia después del peso.
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(4)">← Anterior</button>
+      <button class="btn btn-primary" onclick="goTo(6)">Siguiente: ¿Ya aprendiste? →</button>
+    </div>
+  </div>
+
+  <!-- SECTION 7: QUIZ -->
+  <div class="section" id="sec-6">
+    <div class="sec-header">
+      <div class="sec-num">Sección 07</div>
+      <h2>¿Cuánto aprendiste? 🧠</h2>
+      <p>3 preguntas rápidas para reforzar lo que viste. ¡No te preocupes, no es un examen oficial!</p>
+    </div>
+
+    <!-- Q1 -->
+    <div class="quiz-card" id="q1">
+      <div class="quiz-q">1. Si la inflación del año fue del 10%, ¿qué le puede pasar al trabajador si el salario mínimo solo sube el 5%?</div>
+      <div class="quiz-options">
+        <button class="quiz-opt" onclick="answer(this,&#39;q1&#39;,&#39;wrong&#39;,&#39;❌ No exactamente. El salario nominal sube, pero el poder adquisitivo (lo que puedes comprar) cae porque los precios subieron más.&#39;)">Gana más dinero y vive mejor</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q1&#39;,&#39;correct&#39;,&#39;✅ Correcto. Aunque el número en pesos sube, alcanza para comprar menos cosas porque los precios subieron más (10% vs 5%). Esto se llama pérdida de poder adquisitivo.&#39;)">Aunque recibe más pesos, puede comprar menos cosas</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q1&#39;,&#39;wrong&#39;,&#39;❌ Incorrecto. El salario nominal sí sube (un 5%), pero su valor real frente a los precios disminuye.&#39;)">El salario se queda exactamente igual</button>
+      </div>
+      <div class="quiz-feedback" id="fb-q1"></div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="quiz-card" id="q2">
+      <div class="quiz-q">2. ¿Qué ocurre si el gobierno y los sindicatos NO llegan a un acuerdo antes del 31 de diciembre?</div>
+      <div class="quiz-options">
+        <button class="quiz-opt" onclick="answer(this,&#39;q2&#39;,&#39;wrong&#39;,&#39;❌ No. El salario mínimo debe actualizarse cada año sin excepción. Dejarlo igual sería no ajustarlo a la inflación, lo que perjudicaría a los trabajadores.&#39;)">El salario mínimo se queda igual al del año anterior</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q2&#39;,&#39;wrong&#39;,&#39;❌ No. Los sindicatos no tienen poder legal de imponer el salario. Solo participan en la negociación.&#39;)">Los sindicatos imponen el aumento que quieran</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q2&#39;,&#39;correct&#39;,&#39;✅ Correcto. Si no hay acuerdo en la mesa, el Gobierno Nacional tiene la facultad legal de fijar el salario mínimo mediante un Decreto antes de que termine el año.&#39;)">El gobierno lo fija mediante un Decreto presidencial</button>
+      </div>
+      <div class="quiz-feedback" id="fb-q2"></div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="quiz-card" id="q3">
+      <div class="quiz-q">3. ¿Por qué se invita al DANE y al Banco de la República a la mesa de negociación?</div>
+      <div class="quiz-options">
+        <button class="quiz-opt" onclick="answer(this,&#39;q3&#39;,&#39;wrong&#39;,&#39;❌ No. Ellos no votan ni deciden. Su papel es aportar datos objetivos y análisis técnico para que la negociación sea informada.&#39;)">Para que ellos decidan el porcentaje final</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q3&#39;,&#39;correct&#39;,&#39;✅ Correcto. El DANE aporta datos de inflación, desempleo y productividad. El Banco de la República aporta análisis sobre la economía. Son la fuente de hechos objetivos que todos deben aceptar.&#39;)">Para aportar datos económicos objetivos que guíen la negociación</button>
+        <button class="quiz-opt" onclick="answer(this,&#39;q3&#39;,&#39;wrong&#39;,&#39;❌ Incorrecto. Ellos representan intereses técnicos, no políticos. No están ahí para defender al gobierno ni a los sindicatos.&#39;)">Para defender los intereses del gobierno en la mesa</button>
+      </div>
+      <div class="quiz-feedback" id="fb-q3"></div>
+    </div>
+
+    <div id="final-msg" style="display:none;">
+      <div class="final-stat">
+        <small>🎉 ¡Completaste la guía!</small>
+        <span class="big">¡Bien hecho!</span>
+        <p style="color:var(--text-dim);font-size:14px;max-width:400px;margin:12px auto 0;">Ahora entiendes cómo se negocia el salario mínimo en Colombia: quiénes participan, qué factores pesan y cómo afecta a toda la economía.</p>
+      </div>
+      <div style="text-align:center;margin-top:8px;">
+        <button class="btn btn-secondary" onclick="goTo(0)">↩ Volver al inicio</button>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-secondary" onclick="goTo(5)">← Anterior</button>
+      <span style="font-size:13px;color:var(--text-dim)">Sección final</span>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let currentSection = 0;
+  const totalSections = 7;
+
+  function goTo(n) {
+    document.getElementById('sec-' + currentSection).classList.remove('active');
+    document.querySelectorAll('.nav-step')[currentSection].classList.remove('active');
+    currentSection = n;
+    document.getElementById('sec-' + n).classList.add('active');
+    document.querySelectorAll('.nav-step')[n].classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (n === 2) setTimeout(animateBars, 300);
+  }
+
+  function toggleActor(el) {
+    el.classList.toggle('open');
+  }
+
+  function animateBars() {
+    document.querySelectorAll('.bar-fill').forEach(bar => {
+      const target = bar.getAttribute('data-w');
+      if (target) bar.style.width = target;
+    });
+  }
+
+  function updateSim() {
+    const inflacion = parseFloat(document.getElementById('sl-inflacion').value);
+    const productividad = parseFloat(document.getElementById('sl-productividad').value);
+    const desempleo = parseFloat(document.getElementById('sl-desempleo').value);
+    const sindical = parseFloat(document.getElementById('sl-sindical').value);
+
+    document.getElementById('val-inflacion').textContent = inflacion.toFixed(1) + '%';
+    document.getElementById('val-productividad').textContent = productividad.toFixed(1) + '%';
+    document.getElementById('val-desempleo').textContent = desempleo.toFixed(1) + '%';
+    document.getElementById('val-sindical').textContent = sindical.toFixed(1) + '%';
+
+    const desempleoPenalty = Math.max(0, (desempleo - 8) * 0.15);
+    const pctAumento = inflacion + productividad + sindical - desempleoPenalty;
+    const base = 1300000;
+    const nuevo = Math.round(base * (1 + pctAumento / 100));
+
+    const formatter = new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', minimumFractionDigits: 0 });
+    document.getElementById('sim-amount').textContent = formatter.format(nuevo);
+
+    const delta = document.getElementById('sim-delta');
+    delta.textContent = '+' + pctAumento.toFixed(1) + '%';
+    delta.className = 'delta ' + (pctAumento >= inflacion ? 'up' : 'down');
+
+    const comment = document.getElementById('sim-comment');
+    if (pctAumento < inflacion) {
+      comment.textContent = '⚠️ El aumento no cubre la inflación. Los trabajadores perderán poder de compra.';
+    } else if (pctAumento >= inflacion && pctAumento < inflacion + 2) {
+      comment.textContent = '✅ Buen balance: cubre inflación y añade algo de poder adquisitivo.';
+    } else {
+      comment.textContent = '🚀 Aumento generoso. Los trabajadores ganan poder de compra, pero puede haber riesgos inflacionarios.';
+    }
+  }
+
+  function answer(btn, qId, result, feedback) {
+    const card = document.getElementById(qId);
+    const opts = card.querySelectorAll('.quiz-opt');
+    opts.forEach(o => o.disabled = true);
+    btn.classList.add(result);
+    const fb = document.getElementById('fb-' + qId);
+    fb.textContent = feedback;
+    fb.className = 'quiz-feedback show ' + (result === 'correct' ? 'good' : 'bad');
+
+    // check if all answered
+    const allAnswered = ['q1','q2','q3'].every(id => {
+      return document.getElementById(id).querySelector('.quiz-opt:disabled');
+    });
+    if (allAnswered) {
+      setTimeout(() => {
+        document.getElementById('final-msg').style.display = 'block';
+        document.getElementById('final-msg').scrollIntoView({ behavior: 'smooth' });
+      }, 600);
+    }
+  }
+
+  // Init sim
+  updateSim();
+</script>
+
+
+</body></html>
